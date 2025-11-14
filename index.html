@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help for Medical Operation - Donations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <h1>Help for Medical Operation</h1>
+            
+            <div class="description">
+                <p>We need your help to cover the costs of an urgent medical operation. Every donation counts and brings us closer to our goal.</p>
+                <p>Yen Peralta is between life and the sample, your generosity can make a difference</p>
+            </div>
+
+            <div class="progress-section">
+                <h3>Donation Progress</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-info">
+                    <span id="currentAmount">$0</span> / <span class="goal">$2,000</span>
+                    <div class="remaining">Remaining: <span id="remaining">$2,000</span></div>
+                </div>
+            </div>
+
+            <div class="donation-section">
+                <h3>Make a Donation</h3>
+                <p class="min-donation">Minimum donation: $50.00</p>
+                
+                <form action="https://www.paypal.com/donate" method="post" target="_blank">
+                    <input type="hidden" name="business" value="yenperalta773@gmail.com">
+                    <input type="hidden" name="currency_code" value="USD">
+                    <input type="hidden" name="amount" value="50">
+                    <button type="submit" class="donate-btn">
+                        Donate with PayPal
+                        <img src="https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-100px.png" alt="PayPal" class="paypal-logo">
+                    </button>
+                </form>
+                
+                <p class="secure-text">🔒 Secure donation via PayPal</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
